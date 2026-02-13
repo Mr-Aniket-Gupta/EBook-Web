@@ -22,7 +22,7 @@
     "fs": "^0.0.1-security",
     "html-to-docx": "^1.8.0",
     "jsonwebtoken": "^9.0.2",
-    "markdown-it": "^14.1.0",
+    "markdown-it": "^14.1.1",
     "mongoose": "^8.19.2",
     "multer": "^2.0.2",
     "multer-storage-cloudinary": "^4.0.0",
